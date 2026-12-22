@@ -684,3 +684,6 @@
 2026-12-19 11:22:28,061 - INFO - Latest data available, nothing to update
 2026-12-20 11:29:15,637 - INFO - Latest data available, nothing to update
 2026-12-21 13:59:16,825 - INFO - Latest data available, nothing to update
+2026-12-22 13:20:30,586 - INFO - Updating data...
+2026-12-22 13:20:30,592 - INFO - Data saved as JSON-file
+2026-12-22 13:20:30,593 - INFO - Data updated successfully!
